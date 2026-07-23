@@ -5,4 +5,4 @@
  * Copyright 2022 NXP
  */
 
-#include "s32g399a-alpha.dtsi"
+#include "s32g399a-dantix.dtsi"

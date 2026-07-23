@@ -8,11 +8,11 @@
 /dts-v1/;
 
 #include "s32g3.dtsi"
-#include "s32gxxxa-alpha.dtsi"
+#include "s32gxxxa-dantix.dtsi"
 
 / {
-	model = "NXP S32G3 Reference Design Board (S32G-VNP-RDB3)";
-	compatible = "nxp,s32g399a-rdb3", "nxp,s32g3";
+	model = "DANTIX S32G3 Board (S32G3 DANTIX)";
+	compatible = "dantix,s32g399a-dantix", "nxp,s32g399a-rdb3", "nxp,s32g3";
 };
 
 &gmac0_mdio {
